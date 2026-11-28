@@ -15,9 +15,3 @@ JoJo's Bizarre Adventure: All-Star Battle R 의 롤백 넷코드(RBProbe)를 시
 실행기를 켤 때 이 저장소의 최신 릴리스(`latest.json`)를 확인해, 새 RBProbe 판은 그 판 폴더로 받고 새 실행기는 바꾼 뒤 다시 켭니다.
 
 ---
-
-# JRB — ASBR rollback test (experimental)
-
-A launcher for testing the RBProbe rollback netcode for JoJo's Bizarre Adventure: All-Star Battle R. **Experimental — may be unstable.**
-
-Download `JRB.zip` from [Releases](../../releases/latest), unzip anywhere, run `JRB.exe`: **Apply** puts the chosen RBProbe build into the game's `japi\plugins` (installing JAPI if needed), **Launch game** starts it through JAPI, **Remove** restores everything. Each build keeps its DLL and logs in `game\japi\online-<version>\`. The launcher updates itself and downloads new RBProbe builds from this repository's latest release.
